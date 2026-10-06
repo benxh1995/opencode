@@ -738,7 +738,7 @@ Cloudflare Workers AI lets you run AI models on Cloudflare's global network dire
 
 ### Corvex
 
-1. Head over to the [Corvex Token Factory dashboard](https://tokenfactory.corvex.cloud/), create an account, and create an API key.
+1. Head over to the [Corvex Token Factory dashboard](https://tokenfactory.corvex.cloud/), create an account, and create an API key. Check the [current models and pricing](https://docs.corvex.cloud/models/overview).
 
 2. Run the `/connect` command and search for **Corvex**.
 
@@ -755,11 +755,13 @@ Cloudflare Workers AI lets you run AI models on Cloudflare's global network dire
    └ enter
    ```
 
-4. Run the `/models` command to select a model like _GLM 5.2 FP8_.
+4. Run the `/models` command to select _GLM 5.3_ or _DeepSeek V4 Flash 0731_.
 
    ```txt
    /models
    ```
+
+For versions without the Corvex catalog entry, use the [custom provider configuration](https://docs.corvex.cloud/integrations/opencode). It uses `https://api.tokenfactory.corvex.cloud/v1` and the exact model IDs `zai-org/GLM-5.3` and `deepseek-ai/DeepSeek-V4-Flash-0731`.
 
 ---
 
